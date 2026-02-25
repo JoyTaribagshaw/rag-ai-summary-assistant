@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+pypdf
+beautifulsoup4
+requests
+google-generativeai
+python-dotenv
+structlog
